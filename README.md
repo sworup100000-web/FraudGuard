@@ -23,3 +23,5 @@ PaySim Mobile Money Transaction Dataset.
 
 ## Team
 Three members
+## Link to streamlit.app
+https://fraudguard-dp5aleefnqmbg2pdmnuybr.streamlit.app/
